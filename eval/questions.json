@@ -1,0 +1,62 @@
+[
+  {
+    "question": "What jurisdiction does the fictional Act cover?",
+    "answerable": true
+  },
+  {
+    "question": "Who receives written requests?",
+    "answerable": true
+  },
+  {
+    "question": "How soon must a request be acknowledged?",
+    "answerable": true
+  },
+  {
+    "question": "What is the decision deadline?",
+    "answerable": true
+  },
+  {
+    "question": "How long is the extension?",
+    "answerable": true
+  },
+  {
+    "question": "When can the deadline be extended?",
+    "answerable": true
+  },
+  {
+    "question": "What information must be withheld?",
+    "answerable": true
+  },
+  {
+    "question": "How long does a requester have to appeal?",
+    "answerable": true
+  },
+  {
+    "question": "Who reviews a refusal?",
+    "answerable": true
+  },
+  {
+    "question": "How long does the review officer have to decide?",
+    "answerable": true
+  },
+  {
+    "question": "How much do electronic copies cost?",
+    "answerable": true
+  },
+  {
+    "question": "What is the price per paper page?",
+    "answerable": true
+  },
+  {
+    "question": "What details must a request include?",
+    "answerable": true
+  },
+  {
+    "question": "What is the criminal penalty for destroying records?",
+    "answerable": false
+  },
+  {
+    "question": "What is the tax rate on property?",
+    "answerable": false
+  }
+]
